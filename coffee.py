@@ -1,4 +1,5 @@
 import logging
+import os
 import random
 import time
 import sqlite3
@@ -13,8 +14,11 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-# Токен бота (замените на ваш)
+# Read the bot token from the environment instead of committing it to source.
 BOT_TOKEN = os.getenv("BOT_TOKEN")
+if not BOT_TOKEN:
+    raise RuntimeError("Set the BOT_TOKEN environment variable before starting the bot.")
+
 # Списки для случайных вариантов
 COFFEE_TYPES = [
     "с булочкой с маком",
