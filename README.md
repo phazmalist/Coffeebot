@@ -2,8 +2,8 @@
 
 # ☕ MacCoffee Bot
 
-**Старый Telegram-бот для шуточной статистики по маккофе**<br />
-**A legacy Telegram bot for playful McCoffee stats**
+**Старый Telegram-бот для шуточной статистики по МакКофе**<br />
+**A legacy Telegram bot for playful MacCoffee stats**
 
 <br />
 
@@ -21,14 +21,14 @@
 
 ## 🇷🇺 Русская версия
 
-Небольшой Telegram-бот для шуточного учёта выпитого маккофе. Бот случайным образом начисляет объём напитка, иногда «проливает» его и ведёт личную статистику пользователей.
+Небольшой Telegram-бот для шуточного учёта выпитого МакКофе. Бот случайным образом начисляет объём напитка, иногда «проливает» его и ведёт личную статистику пользователей.
 
 ### ☕ Возможности
 
 | Команда | Что делает |
 | :--- | :--- |
 | `/start` | Приветствие и клавиатура с основными действиями |
-| `/maccoffee` | Случайно начисляет от 0,1 до 6 литров маккофе |
+| `/maccoffee` | Случайно начисляет от 0,1 до 6 литров МакКофе |
 | `/stats` | Показывает личный итог и топ-5 пользователей |
 
 Также бот реагирует на точные фразы `Випити маккофе`, `Выпить маккофе` и `маккофе`. Между начислениями действует часовой cooldown; шанс «пролить» напиток — 15%.
@@ -55,14 +55,14 @@ python coffee.py
 
 ## 🇬🇧 English version
 
-A small Telegram bot for playfully tracking how much McCoffee users have “drunk.” It randomly adds drink amounts, sometimes “spills” coffee, and keeps per-user stats.
+A small Telegram bot for playfully tracking how much MacCoffee users have “drunk.” It randomly adds drink amounts, sometimes “spills” coffee, and keeps per-user stats.
 
 ### ☕ Features
 
 | Command | Description |
 | :--- | :--- |
 | `/start` | Shows a welcome message and the main reply keyboard |
-| `/maccoffee` | Randomly adds between 0.1 and 6 liters of McCoffee |
+| `/maccoffee` | Randomly adds between 0.1 and 6 liters of MacCoffee |
 | `/stats` | Shows your total and the top-five leaderboard |
 
 The bot also responds to the exact phrases `Випити маккофе`, `Выпить маккофе`, and `маккофе`. There is a one-hour cooldown between entries and a 15% chance of a coffee “spill.”
